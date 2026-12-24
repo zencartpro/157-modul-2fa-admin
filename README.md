@@ -56,30 +56,30 @@ Laden Sie die Dateien danach in das Adminverzeichnis Ihres Shops hoch und übers
 
 ## Konfiguration/Ersteinrichtung
 
-Loggen Sie sich nun aus der Administration aus und wieder ein.  
-Da Sie die 2FA vorher generell aktiviert haben, werden Sie nun aufgefordert die Ersteinrichtung abzuschließen.  
-Wählen Sie wie Sie die 2FA für diesen Adminuser nutzen wollen. Entweder per App (empfohlen) oder per Zusendung eines Codes per Email.  
-Je nachdem schließen Sie die Einrichtung durch Scannen des angezeigten QR Codes in Ihrer Authenticator-App oder durch Eingabe des per Email versandten 6-stelligen Codes ab.  
-Fertig  
-Ab sofort werden Sie zum Admin Login mit diesem User immer die gewählte 2-Faktor Methode nutzen müssen.  
-Wenn Sie in Ihrem Shop mehrere Administratoren haben, dann lassen Sie die Ersteinrichtigung nun auch von Ihren anderen Administratoren durchführen.
+Loggen Sie sich nun aus der Administration aus und wieder ein.<br>    
+Da Sie die 2FA vorher generell aktiviert haben, werden Sie nun aufgefordert die Ersteinrichtung abzuschließen.<br>
+Wählen Sie wie Sie die 2FA für diesen Adminuser nutzen wollen. Entweder per App (empfohlen) oder per Zusendung eines Codes per Email.<br> 
+Je nachdem schließen Sie die Einrichtung durch Scannen des angezeigten QR Codes in Ihrer Authenticator-App oder durch Eingabe des per Email versandten 6-stelligen Codes ab.<br>  
+Fertig<br>
+Ab sofort werden Sie zum Admin Login mit diesem User immer die gewählte 2-Faktor Methode nutzen müssen.<br>  
+Wenn Sie in Ihrem Shop mehrere Administratoren haben, dann lassen Sie die Ersteinrichtigung nun auch von Ihren anderen Administratoren durchführen.<br>
 
 ## Zurücksetzen der 2FA für einen bestimmten Admin User
-In der Zen Cart Administration haben Sie unter Administratoren > Admin User nun zusätzliche Optionen zur Verfügung.  
-Wenn ein Admin-User die 2FA für sein Konto eingerichtet hat, aber Probleme bei der Nutzung hat und die 2FA zurücksetzen muss, um sie neu einzurichten (oder wenn er die Authenticator App gewechselt hat und eine neue Einrichtung benötigt) oder die MFA-Methode wechseln möchte (App vs. E-Mail):  
-Verwenden Sie den Button „Zurücksetzen“ neben seinem Namen und anschließend die Schaltfläche „Bestätigen“.  
-Dadurch werden alle bisherigen 2FA-Codes für sein Konto gelöscht (das bedeutet, dass er alle alten 2FA-Einrichtungen für den Admin-Bereich in seinen Apps für Einmal-Passcodes löschen sollte).  
+In der Zen Cart Administration haben Sie unter Administratoren > Admin User nun zusätzliche Optionen zur Verfügung.<br>  
+Wenn ein Admin-User die 2FA für sein Konto eingerichtet hat, aber Probleme bei der Nutzung hat und die 2FA zurücksetzen muss, um sie neu einzurichten (oder wenn er die Authenticator App gewechselt hat und eine neue Einrichtung benötigt) oder die MFA-Methode wechseln möchte (App vs. E-Mail):<br>  
+Verwenden Sie den Button „Zurücksetzen“ neben seinem Namen und anschließend die Schaltfläche „Bestätigen“.<br>  
+Dadurch werden alle bisherigen 2FA-Codes für sein Konto gelöscht (das bedeutet, dass er alle alten 2FA-Einrichtungen für den Admin-Bereich in seinen Apps für Einmal-Passcodes löschen sollte).<br> 
 Bei der nächsten Anmeldung wird er dann aufgefordert, die MFA erneut einzurichten.
 
 ## 2FA für einen bestimmten Benutzer deaktivieren
-Sie können die 2FA benutzerspezifisch unter Administratoren > Admin User auch für einen User komplett deaktivieren.  
-Falls für das Konto bereits 2FA eingerichtet ist, können Sie diese erst „Zurücksetzen“ (und durch Bestätigen) entfernen.  
-Und danach mit der Schaltfläche „Ausnehmen“ für den User deaktivieren  
+Sie können die 2FA benutzerspezifisch unter Administratoren > Admin User auch für einen User komplett deaktivieren.<br>  
+Falls für das Konto bereits 2FA eingerichtet ist, können Sie diese erst „Zurücksetzen“ (und durch Bestätigen) entfernen.<br>  
+Und danach mit der Schaltfläche „Ausnehmen“ für den User deaktivieren<br>
 Dadurch wird 2FA für den ausgewählten Admin User ab seiner nächsten Anmeldung deaktiviert und das Login so wie früher rein mit dem Passwort möglich sein.
 
 ## 2FA für die gesamte Website deaktivieren
 Wenn Sie die 2FA nicht mehr verwenden möchten, können Sie die Funktionalität generell unter Konfiguration > Zwei-Faktor-Authentifierung komplett deaktivieren
 
 ## Notfall - Sie können als einziger Super Admin nicht mehr einloggen, da z.B. Smartphone verloren
-In diesem Fall können Sie die 2FA ja nicht mehr via Shopadministration deaktivieren.  
+In diesem Fall können Sie die 2FA ja nicht mehr via Shopadministration deaktivieren.<br> 
 Deaktivieren Sie die 2FA daher in der Datenbank und stellen Sie MFA_ENABLED von True auf False  
