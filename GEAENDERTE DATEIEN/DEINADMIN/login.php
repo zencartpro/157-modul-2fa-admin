@@ -5,14 +5,10 @@
  * Zen Cart German Version - www.zen-cart-pro.at
  * @copyright Portions Copyright 2003 osCommerce
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: login.php for 2FA 2026-12-23 18:44:16Z webchills $
+ * @version $Id: login.php for 2FA 2026-12-24 18:10:16Z webchills $
  */
 require 'includes/application_top.php';
 
-
-// PCI-DSS / PA-DSS requirements for lockouts and intervals:
-define('ADMIN_LOGIN_LOCKOUT_TIMER', (30 * 60));
-define('ADMIN_PASSWORD_EXPIRES_INTERVAL', strtotime('- 90 day'));
 
 //////////
 $admin_name = $admin_pass = $message = "";

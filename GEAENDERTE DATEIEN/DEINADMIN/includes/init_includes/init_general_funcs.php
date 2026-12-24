@@ -1,12 +1,12 @@
 <?php
 /**
- * Zen Cart German Specific (158 code in 157 / zencartpro adaptations)
+ * Zen Cart German Specific (230 code in 157 / zencartpro adaptations)
  
- * @copyright Copyright 2003-2023 Zen Cart Development Team
+ * @copyright Copyright 2003-2026 Zen Cart Development Team
  * Zen Cart German Version - www.zen-cart-pro.at
  * @copyright Portions Copyright 2003 osCommerce
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: init_general_funcs.php for 2FA 2026-12-23 14:49:16Z webchills $
+ * @version $Id: init_general_funcs.php for 2FA 2026-12-24 18:49:16Z webchills $
  */
 if (!defined('IS_ADMIN_FLAG')) {
   die('Illegal Access');
@@ -16,6 +16,7 @@ if (!defined('IS_ADMIN_FLAG')) {
 define('BOX_WIDTH', 125); // how wide the boxes should be in pixels (default: 125)
 
 
+require 'includes/init_includes/init_pci_settings.php';
 
 require DIR_FS_CATALOG . DIR_WS_FUNCTIONS . 'database.php';
 

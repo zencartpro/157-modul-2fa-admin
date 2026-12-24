@@ -6,9 +6,10 @@
 * Zen Cart German Version - www.zen-cart-pro.at
 * @copyright Portions Copyright 2003 osCommerce
 * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
-* @version $Id: mfa.php 2026-12-23 09:55:16Z webchills $
+* @version $Id: mfa.php 2026-12-24 18:20:16Z webchills $
 */
 require 'includes/application_top.php';
+if (!defined('MFA_ENABLED')) define('MFA_ENABLED', 'False');
 
 // load standalone Authenticator class
 require_once DIR_FS_ADMIN . DIR_WS_CLASSES . 'MultiFactorAuth.php';

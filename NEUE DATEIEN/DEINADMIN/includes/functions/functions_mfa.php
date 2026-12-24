@@ -8,6 +8,7 @@
 * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
 * @version $Id: functions_mfa.php 2026-12-24 17:12:16Z webchills $
 */
+if (!defined('MFA_ENABLED')) define('MFA_ENABLED', 'False');
 require_once DIR_FS_ADMIN . DIR_WS_CLASSES . 'MultiFactorAuth.php';
 
 /**
@@ -33,8 +34,7 @@ function zen_mfa_handler(array $admin_info = []): bool
         $_SESSION['mfa'] = [];
     }
 
-    $user_mfa_data = json_decode($admin_info['mfa'] ?? '', true, 2);
-    if (!defined('MFA_ENABLED')) define('MFA_ENABLED', 'False');
+    $user_mfa_data = json_decode($admin_info['mfa'] ?? '', true, 2);    
     $mfa_status_of_store = MFA_ENABLED === 'True';
     if ($mfa_status_of_store === false) {
         return true;
