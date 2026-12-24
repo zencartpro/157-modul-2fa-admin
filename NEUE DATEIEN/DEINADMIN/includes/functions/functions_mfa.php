@@ -6,7 +6,7 @@
 * Zen Cart German Version - www.zen-cart-pro.at
 * @copyright Portions Copyright 2003 osCommerce
 * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
-* @version $Id: functions_mfa.php 2026-12-23 15:55:16Z webchills $
+* @version $Id: functions_mfa.php 2026-12-24 17:12:16Z webchills $
 */
 require_once DIR_FS_ADMIN . DIR_WS_CLASSES . 'MultiFactorAuth.php';
 
@@ -34,7 +34,7 @@ function zen_mfa_handler(array $admin_info = []): bool
     }
 
     $user_mfa_data = json_decode($admin_info['mfa'] ?? '', true, 2);
-
+    if (!defined('MFA_ENABLED')) define('MFA_ENABLED', 'False');
     $mfa_status_of_store = MFA_ENABLED === 'True';
     if ($mfa_status_of_store === false) {
         return true;
